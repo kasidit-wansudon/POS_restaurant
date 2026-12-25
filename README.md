@@ -1,18 +1,15 @@
-# kasidi Commit
+# POS_restaurant
 
-# test_scan
-Resterant
-A new Flutter project.
+Despite its name this is not a point of sale. It is a copy of
+[Scanner_flutter_image_camera](https://github.com/kasidit-wansudon/Scanner_flutter_image_camera) from April to June 2023,
+with no restaurant code in it: it reads a QR code or barcode from a picture or from the camera.
 
-## Getting Started
+Not maintained. Written with Flutter 3.7.9. Last checked in December 2026 with Flutter 3.47.5: analysis and web build pass. There are no tests.
+Android and iOS builds were not tried again. In a browser the app opens, but the `scan` package only works on Android and iOS.
 
-This project is a starting point for a Flutter application.
+## Run
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```sh
+flutter pub get
+flutter run -d <device>
+```
